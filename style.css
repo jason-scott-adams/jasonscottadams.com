@@ -340,6 +340,10 @@ footer {
     padding: 0.38rem 0;
     break-inside: avoid;
   }
+  /* Dates sit under each title so text extraction keeps them with their job. */
+  .job .head, .job .when {
+    display: block;
+  }
   .job ul, .resume-list, .skill-cloud, .certs, .job p {
     font-size: 8.5pt;
     line-height: 1.32;
